@@ -141,17 +141,13 @@ For simple demo purposes, the response is assigned to the `data` argument of the
 This is my numbered list: 
 
 1. Number1 
-
 2. Number2 
-
 3. Number3 
 
 This is my bulleted list: 
 
 * Bullet1 
-
 * Bullet2 
-
 * Bullet3 
 
 This is my **boldfaced** word. 
